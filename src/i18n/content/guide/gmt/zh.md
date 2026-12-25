@@ -1,5 +1,5 @@
 ---
-title: 'GMT 多段 ASCII 格式说明 | 地理工具箱'
+title: 'GMT 多段 ASCII 格式说明 | GIS 在线工具'
 description: 'GMT 多段 ASCII 的段头、经纬度行与 z 值写法，-R / -J 绘图参数如何决定范围与投影，以及它没有属性表和坐标系声明的限制，适合什么场景。'
 heading: GMT 格式详解：多段 ASCII 与绘图约定
 group: vector

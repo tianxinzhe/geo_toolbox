@@ -1,5 +1,5 @@
 ---
-title: DXF 格式详解：组码、实体与坐标限制 | 地理工具箱
+title: DXF 格式详解：组码、实体与坐标限制 | GIS 在线工具
 description: DXF 的组码与值成对结构、SECTION/ENTITIES、POINT、LINE、LWPOLYLINE 实体写法，以及缺少坐标系声明、圆弧离散化和属性丢失问题。
 heading: DXF 格式详解：组码、实体与坐标限制
 group: vector

@@ -1,5 +1,5 @@
 ---
-title: GPX 格式详解：航点、轨迹与路线 | 地理工具箱
+title: GPX 格式详解：航点、轨迹与路线 | GIS 在线工具
 description: 'GPX 的 wpt、trk、rte 三类核心元素，lat/lon 属性写法、时间与海拔字段，以及它不能表达面、属性能力弱的限制，导入导出时需要注意什么。'
 heading: GPX 格式详解：航点、轨迹与路线
 group: vector
@@ -20,7 +20,7 @@ GPS 设备、运动手表、轨迹应用基本都认 GPX。它本质是一份 XM
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<gpx version="1.1" creator="GeoToolbox"
+<gpx version="1.1" creator="GIS Online Tools"
      xmlns="http://www.topografix.com/GPX/1/1">
   <wpt lat="39.9088" lon="116.3974">
     <name>天安门</name>

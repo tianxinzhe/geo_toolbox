@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "地理工具箱 · 纯静态、全本地计算的地理信息工具矩阵站",
+  "description": "GIS 在线工具 · 纯静态、全本地计算的地理信息工具矩阵站",
   "engines": {
     "node": ">=20"
   },

@@ -1,5 +1,5 @@
 ---
-title: 'WKT：几何文本、SRID 与 EWKT | 地理工具箱'
+title: 'WKT：几何文本、SRID 与 EWKT | GIS 在线工具'
 description: WKT 的 POINT、LINESTRING、POLYGON、MULTIPOLYGON 写法，Z/M 维度、环闭合规则，以及标准 WKT 与 PostGIS EWKT 的 SRID 区别。
 heading: WKT 格式详解：几何文本、SRID 与 EWKT
 group: vector

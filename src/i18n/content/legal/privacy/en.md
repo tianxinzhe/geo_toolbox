@@ -1,6 +1,6 @@
 ---
-title: 'Privacy Policy | GeoToolbox'
-description: 'GeoToolbox privacy policy: no accounts, no data collection, calculations run in your browser and files are never uploaded. Also covers ads and tiles.'
+title: 'Privacy Policy | GIS Online Tools'
+description: 'GIS Online Tools privacy policy: no accounts, no data collection, calculations run in your browser and files are never uploaded. Also covers ads and tiles.'
 updated: 2026-11-07
 ---
 
@@ -8,7 +8,7 @@ Effective date: 7 November 2026
 
 ## The short version
 
-**This site does not collect anything you type into it.** That is not a promise, it is a consequence of the architecture. GeoToolbox is a purely static site deployed on Cloudflare Pages. There is **no backend**: no server-side API, no database, no job queue. Coordinates you enter, text you paste and files you upload are processed inside your own browser, and the results are produced there too. The site has no technical means of receiving that data.
+**This site does not collect anything you type into it.** That is not a promise, it is a consequence of the architecture. GIS Online Tools is a purely static site deployed on Cloudflare Pages. There is **no backend**: no server-side API, no database, no job queue. Coordinates you enter, text you paste and files you upload are processed inside your own browser, and the results are produced there too. The site has no technical means of receiving that data.
 
 ## What this site does not do
 

@@ -1,5 +1,5 @@
 ---
-title: '按属性提取要素 — 在线按字段筛选矢量数据 | 地理工具箱'
+title: '按属性提取要素 — 在线按字段筛选矢量数据 | GIS 在线工具'
 description: '上传 GeoJSON、KML、Shapefile 等矢量文件，选择字段与条件（等于、不等于、包含、大于、为空等），提取符合条件的要素并导出 GeoJSON，全部在浏览器本地完成。'
 updated: 2026-11-23
 readingMinutes: 6

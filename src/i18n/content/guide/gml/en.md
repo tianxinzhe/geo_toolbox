@@ -1,5 +1,5 @@
 ---
-title: 'GML explained: XML features and axis order | GeoToolbox'
+title: 'GML explained: XML features and axis order | GIS Online Tools'
 description: 'How GML structures features, gml:pos and srsName, the namespace rules, the EPSG:4326 axis-order ambiguity, and why GML files are large.'
 heading: "GML explained: OGC XML features and axis order"
 group: vector

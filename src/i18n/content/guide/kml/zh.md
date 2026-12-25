@@ -1,5 +1,5 @@
 ---
-title: 'KML 与 KMZ：结构、样式与打包 | 地理工具箱'
+title: 'KML 与 KMZ：结构、样式与打包 | GIS 在线工具'
 description: KML 的 Document、Placemark、coordinates 与样式结构，KMZ 作为 ZIP 容器的组成，以及它们在坐标系、属性与附件上的限制。
 heading: KML 与 KMZ 格式详解：结构、样式与打包
 group: vector

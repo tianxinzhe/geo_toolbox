@@ -1,5 +1,5 @@
 ---
-title: 'Disclaimer | GeoToolbox'
+title: 'Disclaimer | GIS Online Tools'
 description: 'Accuracy and fitness for purpose, why nothing here is a legally valid survey, and attribution of basemap, EPSG and algorithm sources.'
 updated: 2026-11-16
 ---

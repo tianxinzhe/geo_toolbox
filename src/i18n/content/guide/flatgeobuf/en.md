@@ -1,5 +1,5 @@
 ---
-title: 'FlatGeobuf explained: FlatBuffers and R-tree | GeoToolbox'
+title: 'FlatGeobuf explained: FlatBuffers and R-tree | GIS Online Tools'
 description: 'The FlatGeobuf header, layer schema, packed R-tree index and streaming reads, plus its single-layer limit and where it fits.'
 heading: "FlatGeobuf explained: FlatBuffers and spatial indexing"
 group: vector

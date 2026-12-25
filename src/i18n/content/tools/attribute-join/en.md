@@ -1,5 +1,5 @@
 ---
-title: 'Attribute Join — Attach CSV or Excel to vectors | GeoToolbox'
+title: 'Attribute Join — Attach CSV or Excel to vectors | GIS Online Tools'
 description: 'Load a vector file and a CSV, TSV or Excel table, match them by a shared field, merge the columns into feature attributes and export GeoJSON locally.'
 updated: 2026-11-13
 faq:

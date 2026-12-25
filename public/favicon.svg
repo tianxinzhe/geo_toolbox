@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
-  <!-- 地理工具箱 favicon：地球经纬网 + 定位十字。
+  <!-- GIS 在线工具 favicon：地球经纬网 + 定位十字。
        只用单一强调色 #2563EB，与 SR-12 色彩系统一致；
        内联 SVG，不引图标库，不自托管字体。 -->
   <rect width="32" height="32" rx="7" fill="#2563EB"/>

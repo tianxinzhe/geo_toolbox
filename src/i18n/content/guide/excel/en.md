@@ -1,5 +1,5 @@
 ---
-title: 'Excel coordinate traps: XLSX and XLS | GeoToolbox'
+title: 'Excel coordinate traps: XLSX and XLS | GIS Online Tools'
 description: 'The ZIP + XML structure of XLSX, how legacy XLS differs, and why date serials, scientific notation, leading zeros or merged cells corrupt coordinates.'
 heading: Excel (XLSX / XLS) coordinate data
 group: vector

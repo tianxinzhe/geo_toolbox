@@ -1,6 +1,6 @@
 ---
-title: 'Vector Format Converter: GeoJSON, KML, GPX | GeoToolbox'
-description: 'Convert between GeoJSON, KML, GPX, Shapefile, GeoPackage, FlatGeobuf, CSV/Excel, WKT, TopoJSON and more in your browser, with properties preserved.'
+title: 'Vector Format Converter — GeoJSON, KML, GPX, SHP | GIS Online Tools'
+description: 'Convert GeoJSON, KML/KMZ, GPX, Shapefile, GeoPackage, FlatGeobuf, CSV/Excel, WKT and TopoJSON online and free, with properties preserved. Nothing is uploaded.'
 updated: 2026-11-23
 faq:
   - q: 'Are my files uploaded to a server?'
@@ -13,6 +13,16 @@ faq:
     a: 'If every feature is a point, the output has lng and lat columns followed by the original properties. As soon as any line or polygon is present, the geometry moves into a single WKT column plus the properties. That way no geometry type is lost. The result panel states which form was used before you download.'
   - q: 'How complete is FlatGeobuf and GeoPackage support?'
     a: 'Both are handled as a single layer: FGB reads or writes one feature collection, while GPKG reads only the first feature layer and reports how many others were present. GPKG export is fixed to EPSG:4326 with a features table and a geom column; attribute types are inferred across features, mixed types fall back to text, and nested objects become JSON strings. FGB infers columns from the first feature, so the tool aligns property keys across all features first and coerces inconsistent types to text. Both are binary with no in-page preview, and empty geometries are written as NULL with a warning.'
+  - q: 'How do I convert GeoJSON to KML?'
+    a: 'Set the source to GeoJSON and the target to KML or KMZ, drop in the .geojson file, check the preview and download. Attributes are preserved and coordinates are treated as WGS 84.'
+  - q: 'How do I convert a Shapefile to GeoJSON?'
+    a: 'Zip the .shp, .dbf, .shx and .prj files together, then choose Shapefile as the source and GeoJSON as the target. If a .prj is present, coordinates are reprojected from its declared CRS to WGS 84; otherwise they are treated as WGS 84.'
+  - q: 'How do I convert CSV or Excel to GeoJSON?'
+    a: 'Upload a CSV, TSV or XLSX file. Common column names such as lat/lng and latitude/longitude are detected automatically; if detection fails, the tool lists the headers so you can pick the longitude and latitude columns, then choose GeoJSON as the target.'
+  - q: 'Is the tool free, and are there limits?'
+    a: 'Yes, it is free and needs no account. A single file can be up to 20 MB or 50,000 features, and pasted text is capped at 200,000 characters.'
+  - q: 'Can I convert several files at once?'
+    a: 'One file at a time for now. To combine layers first, merge them with the layer merge tool, then convert the result here.'
 ---
 
 ## What this tool solves
@@ -20,6 +30,51 @@ faq:
 The same geographic dataset is often required in different file formats: GIS desktop software prefers GeoJSON or TopoJSON, Google Earth wants KML/KMZ, GPS devices and sports apps use GPX, spreadsheets and reports need CSV, and databases or development work often use WKT. For large datasets and GIS databases, FlatGeobuf and GeoPackage are increasingly the exchange formats. The conversion itself is not hard. The hard part is finding a tool that needs no account, keeps your data on your machine and preserves geometry and attributes.
 
 This tool keeps the whole chain in the browser. You choose the source and target formats; it reads, parses, summarises and validates the data, then you preview and download. The file never leaves your device.
+
+## Common conversions
+
+These are the combinations people ask for most. Each link jumps to the matching section. The steps are always the same: choose a source format, choose a target format, drop in the file, preview and download.
+
+- [GeoJSON to KML](#geojson-to-kml) — for Google Earth and Google Maps
+- [KML to GeoJSON](#kml-to-geojson) — for web maps, GIS and databases
+- [Shapefile to GeoJSON](#shapefile-to-geojson) — to publish SHP data on the web
+- [GeoJSON to Shapefile](#geojson-to-shapefile) — for QGIS, ArcGIS and traditional GIS workflows
+- [GPX to GeoJSON](#gpx-to-geojson) — to put tracks and waypoints on a map
+- [GeoJSON to GPX](#geojson-to-gpx) — for sports watches, bike computers and GPS devices
+- [CSV to GeoJSON](#csv-to-geojson) — to turn spreadsheet coordinates into a map layer
+- [DXF to GeoJSON](#dxf-to-geojson) — to bring CAD drawings into GIS
+
+## GeoJSON to KML
+
+Choose GeoJSON as the source and KML or KMZ as the target, then drop in the `.geojson` file. Properties are preserved in the KML output, so feature information is still available in Google Earth. KMZ is simply a zipped KML and is smaller to share.
+
+## KML to GeoJSON
+
+Both `.kml` and `.kmz` are accepted. Points, lines and polygons become GeoJSON Point, LineString and Polygon features, and the folder structure is flattened into properties. Icons and styles from KML are not carried over; geometry and attributes are.
+
+## Shapefile to GeoJSON
+
+Zip the `.shp`, `.dbf`, `.shx` and `.prj` files together and upload the archive. Choose Shapefile as the source and GeoJSON as the target. When a `.prj` is present, coordinates are reprojected from its declared CRS to WGS 84; without one they are treated as WGS 84 and the summary says so. Only the first layer is read.
+
+## GeoJSON to Shapefile
+
+The download is a ZIP containing `.shp/.shx/.dbf/.prj/.cpg`, with coordinates in WGS 84 and attributes written to DBF as UTF-8. A single Shapefile layer can hold only one geometry type, so mixed points, lines and polygons are split into several layers. DBF field names are limited to 10 characters, and longer names are renamed with a warning.
+
+## GPX to GeoJSON
+
+GPX waypoints become points, while routes and tracks become lines. GPX has no polygon concept, so the output never contains a Polygon and is ready to drop onto a map.
+
+## GeoJSON to GPX
+
+Only points and lines fit GPX. If the data contains polygons, the tool lists the affected feature count and geometry types and lets you skip them or pick another format. GPX can carry only name and description, so other attributes must be merged into the description or dropped, and you choose which.
+
+## CSV to GeoJSON
+
+Upload a CSV, TSV or XLSX file. Common column names such as `lat/lng`, `latitude/longitude`, `纬度/经度` and `y/x` are detected automatically, and each row becomes a feature. If the table has a WKT geometry column, it is used instead so lines and polygons survive; otherwise rows are treated as points. When detection fails, the tool lists the headers and asks you to choose the coordinate columns.
+
+## DXF to GeoJSON
+
+Only ASCII 2D entities are read: POINT, LINE, LWPOLYLINE, POLYLINE, CIRCLE and ARC. DXF carries no attributes, and CAD coordinates declare no geographic CRS, so the result is pure geometry. Before placing it on a map, confirm the projection and coordinate range of the original drawing.
 
 ## Supported formats
 

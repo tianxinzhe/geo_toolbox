@@ -1,5 +1,5 @@
 ---
-title: 'Choosing UTM or Gauss-Krüger by EPSG code | GeoToolbox'
+title: 'Choosing UTM or Gauss-Krüger by EPSG code | GIS Online Tools'
 description: 'What happens between lon/lat and planar coordinates, how UTM differs from Gauss-Krüger, how to read EPSG codes, and the zone, axis and unit traps.'
 heading: Map projections and EPSG codes
 group: projection

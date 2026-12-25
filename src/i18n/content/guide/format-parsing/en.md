@@ -1,5 +1,5 @@
 ---
-title: 'How 16 vector formats are parsed | GeoToolbox'
+title: 'How 16 vector formats are parsed | GIS Online Tools'
 description: 'How 16 vector formats are detected, parsed and written, with a minimal example for each, from GeoJSON and Shapefile to WKT and GeoPackage.'
 heading: 'How vector formats are parsed: 16 inputs with minimal examples'
 group: vector
@@ -140,7 +140,7 @@ GPX only has waypoints, tracks and routes. `wpt` becomes a point, `trk` and `rte
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<gpx version="1.1" creator="Geo Toolbox" xmlns="http://www.topografix.com/GPX/1/1">
+<gpx version="1.1" creator="GIS Online Tools" xmlns="http://www.topografix.com/GPX/1/1">
   <wpt lat="40.7580" lon="-73.9855"><name>Times Square</name></wpt>
   <trk>
     <name>Walk</name>

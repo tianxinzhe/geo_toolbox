@@ -1,5 +1,5 @@
 ---
-title: 'Google 瓦片坐标生成 | 地理工具箱'
+title: 'Google 瓦片坐标生成 | GIS 在线工具'
 description: '在地图上框选区域，或导入 GeoJSON，按指定缩放级别计算 Google / XYZ 瓦片编号，并按层级导出 x/y/z CSV 或瓦片面 GeoJSON。'
 updated: 2026-11-23
 faq:

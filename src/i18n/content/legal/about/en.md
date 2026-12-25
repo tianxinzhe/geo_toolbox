@@ -1,12 +1,12 @@
 ---
-title: 'About | GeoToolbox'
-description: 'What GeoToolbox is, who it is for and how it is maintained: fifteen geospatial utilities computed locally, with no sign-up and no upload.'
+title: 'About | GIS Online Tools'
+description: 'What GIS Online Tools (Geo Tool) is, who it is for and how it is maintained: fifteen online GIS utilities computed locally, with no sign-up and no upload.'
 updated: 2026-11-23
 ---
 
 ## What this site is
 
-GeoToolbox is a collection of **online geospatial utilities**. Fifteen tools cover four recurring needs:
+GIS Online Tools (often searched for as Geo Tool or GeoToolbox) is a collection of **online GIS (geographic information system) utilities**. Fifteen tools cover four recurring needs:
 
 - **Coordinates and conversion** — degrees-minutes-seconds to decimal degrees, and projected coordinate conversion by EPSG code
 - **Data formats** — GeoJSON / KML / KMZ / GPX / TopoJSON conversion, WKT to GeoJSON and back, and MVT vector tile decoding

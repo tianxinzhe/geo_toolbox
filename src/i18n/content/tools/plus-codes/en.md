@@ -1,5 +1,5 @@
 ---
-title: 'Plus Codes Converter - Open Location Code | GeoToolbox'
+title: 'Plus Codes Converter - Open Location Code | GIS Online Tools'
 description: 'Encode latitude and longitude as a Plus Code, or decode a full code back to coordinates. Supports 10 and 11 digits. Runs entirely in your browser.'
 updated: 2026-11-16
 faq:

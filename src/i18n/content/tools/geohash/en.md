@@ -1,5 +1,5 @@
 ---
-title: 'GeoHash Encoder and Decoder | GeoToolbox'
+title: 'GeoHash Encoder and Decoder | GIS Online Tools'
 description: 'Encode latitude and longitude into a GeoHash, or decode one into its centre, bounding box, size and neighbours. Runs locally in your browser.'
 updated: 2026-11-08
 faq:

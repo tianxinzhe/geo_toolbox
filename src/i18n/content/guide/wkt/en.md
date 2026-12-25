@@ -1,5 +1,5 @@
 ---
-title: 'WKT explained: geometry, dimensions and SRID | GeoToolbox'
+title: 'WKT explained: geometry, dimensions and SRID | GIS Online Tools'
 description: 'How WKT writes points, lines and polygons, the Z and M dimensions, ring closure rules, and how standard WKT differs from PostGIS EWKT.'
 heading: "WKT explained: geometry text, dimensions and SRID"
 group: vector

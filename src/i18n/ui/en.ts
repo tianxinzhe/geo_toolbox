@@ -44,7 +44,7 @@ const en = {
   'a11y.related': 'Related tools',
   'a11y.advertisement': 'Advertisement',
   'a11y.search': 'Search tools',
-  'a11y.siteHome': 'GeoToolbox home',
+  'a11y.siteHome': 'GIS Online Tools home',
 
   /* ---------- 通用动作 ---------- */
   'common.convert': 'Convert',
@@ -118,10 +118,10 @@ const en = {
   'err.generic': 'Something went wrong. Your input has been kept.',
 
   /* ---------- 首页与索引 ---------- */
-  'home.seoTitle': 'GeoToolbox — 15 browser-based geospatial tools',
-  'home.h1': 'Geospatial tools that never leave your browser',
+  'home.seoTitle': 'GIS Online Tools — free Geo Tool & 15 browser-based GIS utilities',
+  'home.h1': 'GIS tools that never leave your browser',
   'home.intro':
-    'Fifteen tools for coordinates, projections and vector formats. No sign-up, no upload — every calculation runs on your device.',
+    'Fifteen online GIS tools — a free Geo Tool for coordinates, projections and vector formats. No sign-up, no upload; every calculation runs on your device.',
   'home.section.tools': 'All tools',
   'home.section.why': 'Why this site',
   'home.why.local': 'Nothing is uploaded. Sensitive boundaries and tracks stay on your machine.',
@@ -314,7 +314,7 @@ const en = {
   'tool.geohash.dir.nw': 'NW',
 
   /* ---------- T06 Vector format converter ---------- */
-  'tool.format-convert.h1': 'Vector Format Converter',
+  'tool.format-convert.h1': 'Vector Format Converter: GeoJSON, KML, GPX & SHP',
   'tool.format-convert.lead':
     'Convert GeoJSON, KML/KMZ, GPX, CSV/TSV, TopoJSON or WKT in your browser. Nothing is uploaded; files stay on your device.',
   'tool.format-convert.modeFile': 'Upload a file',
@@ -873,9 +873,9 @@ const en = {
   'tool.dissolve.errGeneric': 'Dissolve failed. Check that the data is valid.',
 
   /* ---------- Guides (P1 /guide/) ---------- */
-  'guide.title': 'Guides: projections, EPSG and vector formats | GeoToolbox',
+  'guide.title': 'GIS guides: projections, EPSG and vector formats | GIS Online Tools',
   'guide.description':
-    'Plain-language guides to map projections, EPSG codes and vector formats, with links to the matching browser-based tools.',
+    'Plain-language GIS guides to map projections, EPSG codes and vector formats, with links to the matching browser-based GIS tools.',
   'guide.h1': 'Guides',
   'guide.group.projection': 'Coordinate systems & projections',
   'guide.group.vector': 'Vector data formats',

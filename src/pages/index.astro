@@ -67,11 +67,12 @@ const groups = TOOLS.reduce<Record<string, typeof TOOLS>>((acc, t) => {
       })()
     </script>
 
-    <title>{site.name.en} — choose your language</title>
+    <title>{site.name.en} (Geo Tool) — choose your language</title>
     <meta
       name="description"
-      content="Choose your language for GeoToolbox: English or Chinese. 15 browser-based geospatial tools for coordinates, projections, formats and map tiles."
+      content="Choose your language for GIS Online Tools (also known as Geo Tool): English or Chinese. 15 browser-based GIS utilities for coordinates, projections, formats and map tiles."
     />
+    <meta name="keywords" content={site.keywords.en.join(', ')} />
     <link rel="canonical" href={absolute(site.url, '/')} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 
@@ -81,7 +82,7 @@ const groups = TOOLS.reduce<Record<string, typeof TOOLS>>((acc, t) => {
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={site.name.en} />
-    <meta property="og:title" content={`${site.name.en} — choose your language`} />
+    <meta property="og:title" content={`${site.name.en} (Geo Tool) — choose your language`} />
     <meta property="og:description" content={site.tagline.en} />
     <meta property="og:url" content={absolute(site.url, '/')} />
 
@@ -89,9 +90,11 @@ const groups = TOOLS.reduce<Record<string, typeof TOOLS>>((acc, t) => {
       '@context': 'https://schema.org',
       '@type': 'WebSite',
       name: site.name.en,
+      alternateName: site.aliases.en,
       url: absolute(site.url, '/'),
       description: site.tagline.en,
-      publisher: { '@type': 'Organization', name: site.name.en }
+      keywords: site.keywords.en.join(', '),
+      publisher: { '@type': 'Organization', name: site.name.en, alternateName: site.aliases.en }
     })} />
 
     <style>

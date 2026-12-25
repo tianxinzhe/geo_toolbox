@@ -1,5 +1,5 @@
 ---
-title: 'DMS to Decimal Degrees Converter | GeoToolbox'
+title: 'DMS to Decimal Degrees Converter | GIS Online Tools'
 description: 'Convert latitude and longitude between decimal degrees, degrees-minutes and DMS. Auto-detects the input format. Runs entirely in your browser.'
 updated: 2026-11-16
 faq:

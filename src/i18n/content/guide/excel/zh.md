@@ -1,5 +1,5 @@
 ---
-title: 'Excel 坐标数据的结构与陷阱 | 地理工具箱'
+title: 'Excel 坐标数据的结构与陷阱 | GIS 在线工具'
 description: XLSX 的 ZIP + XML 结构、旧版 XLS 的 BIFF 差异，以及日期序列号、科学计数法、前导零、公式和合并单元格为什么会改坏坐标数据。
 heading: Excel（XLSX / XLS）坐标数据详解
 group: vector

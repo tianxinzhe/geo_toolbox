@@ -1,5 +1,5 @@
 ---
-title: '投影与 EPSG：UTM 与高斯克吕格 | 地理工具箱'
+title: '投影与 EPSG：UTM 与高斯克吕格 | GIS 在线工具'
 description: '从经纬度到平面坐标要经过什么，UTM 与高斯克吕格的区别，EPSG 编码如何查，以及跨带、轴顺序与单位这些常见坑，并给出按场景选型的参考建议。'
 heading: 地图投影与 EPSG：UTM、高斯克吕格怎么选
 group: projection

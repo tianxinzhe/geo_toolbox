@@ -1,5 +1,5 @@
 ---
-title: 'GeoJSON explained: structure and limits | GeoToolbox'
+title: 'GeoJSON explained: structure and limits | GIS Online Tools'
 description: 'The FeatureCollection, Feature and Geometry structure, longitude-first WGS84 convention, polygon ring rules, and GeoJSON size and CRS limits.'
 heading: "GeoJSON explained: structure and limits"
 group: vector

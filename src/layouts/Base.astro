@@ -132,6 +132,7 @@ const needsConsent = CONSENT_REQUIRED.includes(lang)
 
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta name="keywords" content={site.keywords[lang].join(', ')} />
     <link rel="canonical" href={canonical} />
     {
       noindex ? (

@@ -1,5 +1,5 @@
 ---
-title: '等距圈与缓冲区计算 | 地理工具箱'
+title: '等距圈与缓冲区计算 | GIS 在线工具'
 description: '以任意点为圆心生成考虑地球曲率的等距圈，支持多重半径，或对已有要素生成缓冲区。地图可视化，并导出 GeoJSON / KML / WKT，全部在浏览器本地完成。'
 updated: 2026-11-23
 readingMinutes: 5

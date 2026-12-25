@@ -1,5 +1,5 @@
 ---
-title: 15 种矢量数据格式总览与选型 | 地理工具箱
+title: 15 种矢量数据格式总览与选型 | GIS 在线工具
 description: GeoJSON、KML、GPX、Shapefile、GeoPackage、FlatGeobuf、DXF 等 15 种矢量格式的分组、适用场景、文本与二进制差异，以及转换时最容易丢失的内容。
 heading: 15 种矢量数据格式总览与选型
 group: vector

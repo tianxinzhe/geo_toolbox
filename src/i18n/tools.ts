@@ -25,29 +25,29 @@ export const CATEGORY_META: Record<CategoryKey, { names: Record<Lang, string>; d
   coordinate: {
     names: { zh: '坐标与转换', en: 'Coordinates & Conversion' },
     desc: {
-      zh: '经纬度写法转换，以及基准面与投影坐标的换算',
-      en: 'Coordinate notation, datum and projection conversions'
+      zh: 'GIS 坐标转换：经纬度写法转换，以及基准面与投影坐标的换算',
+      en: 'GIS coordinate notation, datum and projection conversions'
     }
   },
   format: {
     names: { zh: '数据格式', en: 'Data Formats' },
     desc: {
-      zh: 'GeoJSON、KML、GPX、TopoJSON、WKT、CSV 等矢量格式的解析与互转，说明各自的字段结构、坐标顺序与转换时容易丢失的信息，全部在浏览器本地处理。',
-      en: 'Parse and convert GeoJSON, KML, GPX, TopoJSON and WKT'
+      zh: 'GIS 数据格式：GeoJSON、KML、GPX、TopoJSON、WKT、CSV 等矢量格式的解析与互转，说明各自的字段结构、坐标顺序与转换时容易丢失的信息，全部在浏览器本地处理。',
+      en: 'Convert GIS data formats: GeoJSON, KML, GPX, TopoJSON and WKT'
     }
   },
   encoding: {
     names: { zh: '空间编码', en: 'Spatial Encoding' },
     desc: {
-      zh: '把坐标压缩成短字符串，便于索引、分享与口述。说明 GeoHash 与 Plus Codes 的原理、精度分级、适用场景与常见误区，全部在浏览器本地计算。',
-      en: 'Compress coordinates into short indexable strings'
+      zh: 'GIS 空间编码：把坐标压缩成短字符串，便于索引、分享与口述。说明 GeoHash 与 Plus Codes 的原理、精度分级、适用场景与常见误区，全部在浏览器本地计算。',
+      en: 'GIS spatial encoding: compress coordinates into short strings'
     }
   },
   map: {
     names: { zh: '地图与可视化', en: 'Map & Visualization' },
     desc: {
-      zh: '在地图上绘制要素、生成缓冲区与 XYZ 瓦片坐标，并导出 GeoJSON、KML 等格式。说明画图、量算与瓦片编号的常见问题，全部在浏览器本地完成。',
-      en: 'Draw features on a map, generate buffers and XYZ tile coordinates'
+      zh: '在线 GIS 地图工具：在地图上绘制要素、生成缓冲区与 XYZ 瓦片坐标，并导出 GeoJSON、KML 等格式。说明画图、量算与瓦片编号的常见问题，全部在浏览器本地完成。',
+      en: 'Online GIS map and visualisation tools: draw, buffer and tile coordinates'
     }
   }
 }

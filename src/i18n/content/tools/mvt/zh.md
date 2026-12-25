@@ -1,5 +1,5 @@
 ---
-title: 'MVT 矢量瓦片解析 | 地理工具箱'
+title: 'MVT 矢量瓦片解析 | GIS 在线工具'
 description: '上传 .pbf/.mvt 矢量瓦片或粘贴 Base64，解析图层、版本、extent、属性与几何，并按 z/x/y 换算经纬度导出 GeoJSON，全部在浏览器本地完成。'
 updated: 2026-11-18
 faq:

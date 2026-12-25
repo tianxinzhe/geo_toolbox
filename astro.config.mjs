@@ -18,10 +18,10 @@ function rehypeLazyImages() {
   }
 }
 
-// 站点主域名：https://www.soulscop.com
+// 站点主域名：https://soulscop.com
 // 影响 canonical / hreflang / sitemap / robots（与 src/config/site.ts 保持一致）
 export default defineConfig({
-  site: 'https://www.soulscop.com',
+  site: 'https://soulscop.com',
   output: 'static',
 
   markdown: {

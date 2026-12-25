@@ -807,7 +807,7 @@ function buildGpx(fc: VectorFeatureCollection, opts: SerializeOptions): { text: 
   }
 
   const text = `<?xml version="1.0" encoding="UTF-8"?>
-<gpx version="1.1" creator="Geo Toolbox" xmlns="http://www.topografix.com/GPX/1/1">
+<gpx version="1.1" creator="GIS Online Tools" xmlns="http://www.topografix.com/GPX/1/1">
 ${body.join('\n')}
 </gpx>`
   return { text, unsupported: { count: unsupportedCount, types: uniqueTypes } }

@@ -1,5 +1,5 @@
 ---
-title: 'KML and KMZ explained: structure and styles | GeoToolbox'
+title: 'KML and KMZ explained: structure and styles | GIS Online Tools'
 description: KML's Document, Placemark, coordinates and styling, what a KMZ archive contains, and their limits on coordinate systems, attributes and attachments.
 heading: "KML and KMZ explained"
 group: vector

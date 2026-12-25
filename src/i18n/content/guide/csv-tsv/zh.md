@@ -1,5 +1,5 @@
 ---
-title: 'CSV 与 TSV 坐标格式与陷阱 | 地理工具箱'
+title: 'CSV 与 TSV 坐标格式与陷阱 | GIS 在线工具'
 description: '经纬度在 CSV / TSV 中的两种组织方式、WKT 列的使用场景、编码与分隔符陷阱，以及为什么表格是最容易出错的地理数据格式，附常见错误对照。'
 heading: CSV 与 TSV 坐标格式详解：列组织与陷阱
 group: vector

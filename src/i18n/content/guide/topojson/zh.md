@@ -1,5 +1,5 @@
 ---
-title: 'TopoJSON：拓扑、arcs 与量化 | 地理工具箱'
+title: 'TopoJSON：拓扑、arcs 与量化 | GIS 在线工具'
 description: TopoJSON 如何用 arcs 共享边界、transform 量化坐标、objects 组织图层，以及它不能直接打开、转换会产生微小偏移等限制。
 heading: TopoJSON 格式详解：拓扑、arcs 与量化
 group: vector

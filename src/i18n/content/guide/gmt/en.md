@@ -1,5 +1,5 @@
 ---
-title: 'GMT explained: multi-segment ASCII and -R/-J | GeoToolbox'
+title: 'GMT explained: multi-segment ASCII and -R/-J | GIS Online Tools'
 description: 'How GMT multi-segment ASCII marks segments, writes lon/lat/z values, how -R and -J control extent and projection, and what it cannot express.'
 heading: "GMT explained: multi-segment ASCII and plotting conventions"
 group: vector

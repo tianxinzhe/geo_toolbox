@@ -1,5 +1,5 @@
 ---
-title: 'Google 瓦片原理：XYZ 与坐标计算 | 地理工具箱'
+title: 'Google 瓦片原理：XYZ 与坐标计算 | GIS 在线工具'
 description: 从 Web 墨卡托到 XYZ 瓦片编号，说明缩放层级如何让瓦片数量翻倍、经纬度怎么换算成 x/y/z、为什么 y 轴向南增大，以及离线包与瓦片预热的实际用途。
 heading: Google 地图瓦片原理：XYZ 编号与坐标计算
 group: tile

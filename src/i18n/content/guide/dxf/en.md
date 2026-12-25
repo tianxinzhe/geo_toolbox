@@ -1,5 +1,5 @@
 ---
-title: 'DXF explained: group codes and entities | GeoToolbox'
+title: 'DXF explained: group codes and entities | GIS Online Tools'
 description: 'How DXF pairs group codes with values, the SECTION/ENTITIES structure, common entities, and why CRS declarations, arcs and attributes go missing.'
 heading: "DXF explained: group codes, entities and coordinate limits"
 group: vector

@@ -1,5 +1,5 @@
 ---
-title: 'GeoPackage explained: SQLite and geometry | GeoToolbox'
+title: 'GeoPackage explained: SQLite and geometry | GIS Online Tools'
 description: 'The gpkg_contents, gpkg_geometry_columns and gpkg_spatial_ref_sys tables, geometry blobs, multi-layer support and spatial indexing.'
 heading: "GeoPackage explained: SQLite container and geometry blobs"
 group: vector

@@ -1,5 +1,5 @@
 ---
-title: 'GeoHash 编解码 | 地理工具箱'
+title: 'GeoHash 编解码 | GIS 在线工具'
 description: '在线把经纬度编码成 GeoHash，或把 GeoHash 解码为中心点、边界框、地面尺寸与八个相邻网格。附 1~12 位精度对照表，全部计算在浏览器本地完成，坐标不上传。'
 updated: 2026-11-08
 faq:

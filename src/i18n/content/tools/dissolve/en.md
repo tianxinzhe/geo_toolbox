@@ -1,5 +1,5 @@
 ---
-title: 'Dissolve by Field — Merge features by value | GeoToolbox'
+title: 'Dissolve by Field — Merge features by value | GIS Online Tools'
 description: 'Load a vector file, pick a field and dissolve features with the same value: polygons are unioned and lines or points become multi-geometries.'
 updated: 2026-11-13
 faq:

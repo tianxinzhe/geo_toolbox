@@ -1,5 +1,5 @@
 ---
-title: 'Plus Codes 位置编码 | 地理工具箱'
+title: 'Plus Codes 位置编码 | GIS 在线工具'
 description: '在线把经纬度编码成 Plus Code（Open Location Code），或把完整编码解码为经纬度与地面尺寸。支持 10 位与 11 位精度，附编码结构、精度对照与短码说明，全部在浏览器本地计算。'
 updated: 2026-11-16
 faq:

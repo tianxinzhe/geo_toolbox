@@ -62,7 +62,16 @@ export function softwareApplicationJsonLd(
     operatingSystem: 'Any (web browser)',
     // 本站无账号、无上传、全本地计算 —— 免费是产品的事实属性，不是促销话术
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-    featureList: tool.keywords.all.slice(0, 8)
+    featureList: tool.keywords.all.slice(0, 8),
+    // 把每个工具挂回 GIS 主题：工具本身的关键词 + 站点别名，
+    // 让搜索引擎理解「Geo Tool / GIS」与每个工具页的从属关系
+    keywords: [...tool.keywords.all, ...(tool.keywords[lang] ?? []), ...site.keywords[lang]].join(', '),
+    isPartOf: {
+      '@type': 'WebSite',
+      name: site.name[lang],
+      alternateName: site.aliases[lang],
+      url: absolute(site.url, `/${lang}/`)
+    }
   }
 }
 
@@ -109,6 +118,7 @@ export function articleJsonLd(opts: {
     publisher: {
       '@type': 'Organization',
       name: site.name[opts.lang],
+      alternateName: site.aliases[opts.lang],
       url: absolute(site.url, '/')
     }
   }
@@ -120,9 +130,16 @@ export function websiteJsonLd(lang: Lang, path: string): Record<string, unknown>
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: site.name[lang],
+    alternateName: site.aliases[lang],
     url: absolute(site.url, path),
     inLanguage: LOCALE[lang],
     description: site.tagline[lang],
-    publisher: { '@type': 'Organization', name: site.name[lang], url: absolute(site.url, '/') }
+    keywords: site.keywords[lang].join(', '),
+    publisher: {
+      '@type': 'Organization',
+      name: site.name[lang],
+      alternateName: site.aliases[lang],
+      url: absolute(site.url, '/')
+    }
   }
 }

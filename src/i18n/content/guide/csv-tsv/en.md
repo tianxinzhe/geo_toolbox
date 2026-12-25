@@ -1,5 +1,5 @@
 ---
-title: "CSV and TSV for coordinates: layout and traps | GeoToolbox"
+title: "CSV and TSV for coordinates: layout and traps | GIS Online Tools"
 description: 'Two ways to lay out longitude and latitude in CSV/TSV, when to use a WKT column, and the encoding and delimiter traps that break spreadsheets.'
 heading: CSV and TSV for coordinates
 group: vector

@@ -1,5 +1,5 @@
 ---
-title: 'Map projections at a glance: coverage and use | GeoToolbox'
+title: 'Map projections at a glance: coverage and use | GIS Online Tools'
 description: WGS84, Web Mercator, UTM, Gauss-Krüger and British National Grid — how the projections on this site group up, where they cover, and when to use each.
 heading: "Map projections at a glance: coverage and use cases"
 group: projection

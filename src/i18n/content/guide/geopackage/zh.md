@@ -1,5 +1,5 @@
 ---
-title: 'GeoPackage 结构与限制 | 地理工具箱'
+title: 'GeoPackage 结构与限制 | GIS 在线工具'
 description: GeoPackage 的系统表 gpkg_contents、gpkg_geometry_columns、gpkg_spatial_ref_sys，几何 blob 的 GP 头与 WKB，以及多图层和空间索引能力。
 heading: GeoPackage 格式详解：SQLite 容器与几何 blob
 group: vector

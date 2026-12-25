@@ -1,5 +1,5 @@
 ---
-title: 'Coordinate Conversion: datums and projections | GeoToolbox'
+title: 'Coordinate Conversion: datums and projections | GIS Online Tools'
 description: 'Two coordinate tools: DMS to decimal degrees, and projected CRS conversion by EPSG code. How to choose between them.'
 updated: 2026-11-23
 ---

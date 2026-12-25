@@ -1,5 +1,5 @@
 ---
-title: '属性连接：CSV 表连接到矢量 | 地理工具箱'
+title: '属性连接：CSV 表连接到矢量 | GIS 在线工具'
 description: '上传矢量文件与 CSV、TSV 或 Excel 属性表，按字段值精确匹配，把表格列并入要素属性，支持保留未匹配要素并导出 GeoJSON，全部在浏览器本地完成。'
 updated: 2026-11-13
 faq:

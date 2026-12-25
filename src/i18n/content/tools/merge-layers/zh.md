@@ -1,5 +1,5 @@
 ---
-title: '合并图层 — 把多个矢量文件拼接为一个图层 | 地理工具箱'
+title: '合并图层 — 把多个矢量文件拼接为一个图层 | GIS 在线工具'
 description: '一次选择多个 GeoJSON、KML、Shapefile、GeoPackage 等矢量文件，为多图层文件选择图层后合并要素并保留属性，查看几何类型分布并导出 GeoJSON，全部在浏览器本地完成。'
 updated: 2026-11-13
 faq:

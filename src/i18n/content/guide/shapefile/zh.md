@@ -1,5 +1,5 @@
 ---
-title: 'Shapefile 多文件结构与限制 | 地理工具箱'
+title: 'Shapefile 多文件结构与限制 | GIS 在线工具'
 description: Shapefile 的 .shp、.shx、.dbf、.prj、.cpg 各文件作用，2GB 上限、10 字符字段名、单几何类型等历史限制，以及正确的打包交付方式。
 heading: Shapefile 格式详解：多文件结构与限制
 group: vector

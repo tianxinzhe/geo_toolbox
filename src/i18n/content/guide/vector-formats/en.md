@@ -1,5 +1,5 @@
 ---
-title: A field guide to 15 vector data formats | GeoToolbox
+title: A field guide to 15 vector data formats | GIS Online Tools
 description: How GeoJSON, KML, GPX, Shapefile, GeoPackage, FlatGeobuf, DXF and nine other vector formats differ, when to use each, and what conversion tends to lose.
 heading: A field guide to 15 vector data formats
 group: vector

@@ -1,5 +1,5 @@
 ---
-title: 'Shapefile explained: multi-file limits | GeoToolbox'
+title: 'Shapefile explained: multi-file limits | GIS Online Tools'
 description: 'What .shp, .shx, .dbf, .prj and .cpg each do, the 2 GB ceiling, 10-character field names, single geometry type, and how to package one.'
 heading: "Shapefile explained: the multi-file format and its limits"
 group: vector

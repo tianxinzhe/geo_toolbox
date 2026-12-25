@@ -1,5 +1,5 @@
 ---
-title: 格式转换如何解析：16 种矢量格式的读入方式 | 地理工具箱
+title: 格式转换如何解析：16 种矢量格式的读入方式 | GIS 在线工具
 description: 从识别、解析到写出，逐种拆解 GeoJSON、TopoJSON、KML、GPX、GML、CSV、XLSX、WKT、DXF、GMT、MIF/MID、Shapefile、FlatGeobuf、GeoPackage 的读入规则，每种配一个最小示例。
 heading: 格式转换如何解析：16 种矢量格式的读入方式与最小示例
 group: vector
@@ -140,7 +140,7 @@ GPX 只有航点、轨迹、路线三类。`wpt` 读成点，`trk` 与 `rte` 读
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<gpx version="1.1" creator="Geo Toolbox" xmlns="http://www.topografix.com/GPX/1/1">
+<gpx version="1.1" creator="GIS Online Tools" xmlns="http://www.topografix.com/GPX/1/1">
   <wpt lat="40.7580" lon="-73.9855"><name>时代广场</name></wpt>
   <trk>
     <name>步行</name>

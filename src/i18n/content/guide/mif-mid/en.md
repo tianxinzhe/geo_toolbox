@@ -1,5 +1,5 @@
 ---
-title: 'MIF/MID explained: geometry and attributes | GeoToolbox'
+title: 'MIF/MID explained: geometry and attributes | GIS Online Tools'
 description: 'MIF Version, Charset, Columns and Data structure, the Point, Line and Region keywords, how MID rows pair up, and its encoding and CRS limits.'
 heading: "MIF/MID explained: geometry and attribute in two files"
 group: vector

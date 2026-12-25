@@ -1,5 +1,5 @@
 ---
-title: 'Equidistant Circles & Buffers | GeoToolbox'
+title: 'Equidistant Circles & Buffers | GIS Online Tools'
 description: 'Create geodesic circles around any point, with multiple radii, or buffer existing features. See the result on a map and export GeoJSON, KML or WKT.'
 updated: 2026-11-23
 readingMinutes: 7

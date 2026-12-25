@@ -1,5 +1,5 @@
 ---
-title: 'GeoHash vs Plus Codes: spatial encoding | GeoToolbox'
+title: 'GeoHash vs Plus Codes: spatial encoding | GIS Online Tools'
 description: 'GeoHash prefix grids and precision, Plus Codes structure and short codes, how they differ for indexing, sharing and privacy, and when to use each.'
 heading: "Spatial encoding explained: GeoHash vs Plus Codes"
 group: projection

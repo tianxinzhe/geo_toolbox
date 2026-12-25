@@ -1,12 +1,12 @@
 ---
-title: '关于本站 | 地理工具箱'
-description: '地理工具箱是什么、为谁而做、如何维护。15 个地理信息小工具，全部在浏览器本地计算，无需注册、无需上传数据，部署在 Cloudflare Pages 上。'
+title: '关于本站 | GIS 在线工具'
+description: 'GIS 在线工具（Geo Tool）是什么、为谁而做、如何维护。15 个在线 GIS 小工具，全部在浏览器本地计算，无需注册、无需上传数据，部署在 Cloudflare Pages 上。'
 updated: 2026-11-23
 ---
 
 ## 这个站是做什么的
 
-地理工具箱是一组**在线地理信息小工具**。目前 15 个工具，覆盖四类高频需求：
+GIS 在线工具（英文名 GIS Online Tools，也常被搜作 Geo Tool 或 GeoToolbox）是一组**在线地理信息（GIS）小工具**。目前 15 个工具，覆盖四类高频需求：
 
 - **坐标与转换**——度分秒与十进制度互转、按 EPSG 代码做投影坐标转换
 - **数据格式**——GeoJSON / KML / KMZ / GPX / TopoJSON 互转、WKT 与 GeoJSON 互转、MVT 矢量瓦片解析

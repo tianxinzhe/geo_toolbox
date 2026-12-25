@@ -1,5 +1,5 @@
 ---
-title: 'FlatGeobuf 格式与空间索引 | 地理工具箱'
+title: 'FlatGeobuf 格式与空间索引 | GIS 在线工具'
 description: 'FlatGeobuf 的文件头、图层 schema、打包 R-tree 空间索引与流式读取方式，以及单图层、不可读等限制和适用场景，以及它适合什么规模的数据。'
 heading: FlatGeobuf 格式详解：FlatBuffers 与空间索引
 group: vector

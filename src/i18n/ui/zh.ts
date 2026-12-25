@@ -36,7 +36,7 @@ const zh: Record<UiKey, string> = {
   'a11y.related': '相关工具',
   'a11y.advertisement': '广告',
   'a11y.search': '搜索工具',
-  'a11y.siteHome': '地理工具箱首页',
+  'a11y.siteHome': 'GIS 在线工具首页',
 
   /* ---------- 通用动作 ---------- */
   'common.convert': '转换',
@@ -107,10 +107,10 @@ const zh: Record<UiKey, string> = {
   'err.generic': '计算出错，你输入的内容已保留。',
 
   /* ---------- 首页与索引 ---------- */
-  'home.seoTitle': '地理工具箱 — 15 个本地计算的地理小工具',
-  'home.h1': '数据不出浏览器的地理信息工具箱',
+  'home.seoTitle': 'GIS 在线工具（Geo Tool）— 15 个本地计算的地理信息工具',
+  'home.h1': '数据不出浏览器的在线 GIS 工具',
   'home.intro':
-    '15 个地理小工具，覆盖坐标、投影与矢量格式。不用注册，不用上传，所有计算都在你的浏览器本地完成，数据不离开设备，适合日常核对与制图，打开即用。',
+    '15 个在线 GIS 小工具（Geo Tool），覆盖坐标、投影与矢量格式。不用注册，不用上传，所有计算都在你的浏览器本地完成，数据不离开设备，适合日常核对与制图，打开即用。',
   'home.section.tools': '全部工具',
   'home.section.why': '为什么用这个站',
   'home.why.local': '数据不上传。地块边界、门店位置、轨迹都留在你自己的设备上。',
@@ -296,7 +296,7 @@ const zh: Record<UiKey, string> = {
   'tool.geohash.dir.nw': '西北',
 
   /* ---------- T06 矢量格式转换 ---------- */
-  'tool.format-convert.h1': '矢量格式转换',
+  'tool.format-convert.h1': '矢量格式转换：GeoJSON、KML、GPX 在线互转',
   'tool.format-convert.lead':
     '在 GeoJSON、KML/KMZ、GPX、CSV/TSV、TopoJSON 与 WKT 之间互转。文件只在你的浏览器里读取，不上传、不经过服务器。',
   'tool.format-convert.modeFile': '上传文件',
@@ -805,9 +805,9 @@ const zh: Record<UiKey, string> = {
   'tool.dissolve.errGeneric': '融合失败，请检查数据是否有效。',
 
   /* ---------- 科普文章（P1 /guide/） ---------- */
-  'guide.title': '科普文章：投影与矢量格式 | 地理工具箱',
+  'guide.title': 'GIS 科普文章：投影、EPSG 与矢量格式 | GIS 在线工具',
   'guide.description':
-    '用通俗语言讲清地图投影、EPSG 编码与矢量格式的区别、选型与常见误区，并链接到可以直接使用的在线工具，边看边算，全部在浏览器本地完成，数据不上传。',
+    '用通俗语言讲清 GIS 里的地图投影、EPSG 编码与矢量格式的区别、选型与常见误区，并链接到可以直接使用的在线 GIS 工具，边看边算，全部在浏览器本地完成，数据不上传。',
   'guide.h1': '科普文章',
   'guide.group.projection': '坐标系与投影',
   'guide.group.vector': '矢量数据格式',

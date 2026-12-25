@@ -1,5 +1,5 @@
 ---
-title: "GPX explained: waypoints, tracks and routes | GeoToolbox"
+title: "GPX explained: waypoints, tracks and routes | GIS Online Tools"
 description: GPX's wpt, trk and rte elements, the lat/lon attribute convention, elevation and time fields, and its inability to store polygons or rich attributes.
 heading: "GPX explained: waypoints, tracks and routes"
 group: vector
@@ -18,7 +18,7 @@ GPX is the de facto standard for GPS devices, sports watches and tracking apps. 
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<gpx version="1.1" creator="GeoToolbox"
+<gpx version="1.1" creator="GIS Online Tools"
      xmlns="http://www.topografix.com/GPX/1/1">
   <wpt lat="39.9088" lon="116.3974">
     <name>Tiananmen</name>

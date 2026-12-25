@@ -1,5 +1,5 @@
 ---
-title: 'How Google map tiles work: XYZ and zoom | GeoToolbox'
+title: 'How Google map tiles work: XYZ and zoom | GIS Online Tools'
 description: 'From Web Mercator to XYZ numbering: how zoom levels multiply tiles, how lon/lat become x/y/z, why y grows southwards, and what tile lists are for.'
 heading: "How Google map tiles work: XYZ, zoom and coordinates"
 group: tile

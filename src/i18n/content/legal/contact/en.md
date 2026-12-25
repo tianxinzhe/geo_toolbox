@@ -1,6 +1,6 @@
 ---
-title: 'Contact | GeoToolbox'
-description: 'How to reach GeoToolbox by email or GitHub Issues: report a wrong calculation, suggest a tool, or flag an error in the documentation.'
+title: 'Contact | GIS Online Tools'
+description: 'How to reach GIS Online Tools by email or GitHub Issues: report a wrong calculation, suggest a tool, or flag an error in the documentation.'
 updated: 2026-11-23
 ---
 

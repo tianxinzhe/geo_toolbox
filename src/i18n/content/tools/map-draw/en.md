@@ -1,5 +1,5 @@
 ---
-title: 'Map Drawing Tool: Points, Lines, Polygons | GeoToolbox'
+title: 'Map Drawing Tool: Points, Lines, Polygons | GIS Online Tools'
 description: 'Draw points, lines, polygons, rectangles and circles on a map, measure length and area, edit attributes, and export GeoJSON, KML, GPX, WKT or CSV.'
 updated: 2026-11-23
 readingMinutes: 6

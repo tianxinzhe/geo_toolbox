@@ -1,5 +1,5 @@
 ---
-title: 'Extract by Attribute — Filter vector features | GeoToolbox'
+title: 'Extract by Attribute — Filter vector features | GIS Online Tools'
 description: 'Load GeoJSON, KML, Shapefile or Excel, choose a field and condition, then export the matching features as GeoJSON. Runs locally in your browser.'
 updated: 2026-11-23
 readingMinutes: 8

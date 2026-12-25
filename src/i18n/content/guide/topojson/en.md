@@ -1,5 +1,5 @@
 ---
-title: 'TopoJSON explained: topology and arcs | GeoToolbox'
+title: 'TopoJSON explained: topology and arcs | GIS Online Tools'
 description: 'How TopoJSON shares boundaries through arcs, quantises coordinates, organises layers, and why it cannot be opened directly and loses some precision.'
 heading: "TopoJSON explained: arcs and quantisation"
 group: vector

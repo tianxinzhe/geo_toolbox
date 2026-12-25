@@ -1,5 +1,5 @@
 ---
-title: 'GeoJSON：结构、坐标顺序与限制 | 地理工具箱'
+title: 'GeoJSON：结构、坐标顺序与限制 | GIS 在线工具'
 description: GeoJSON 的 FeatureCollection、Feature 与 Geometry 结构，经纬度顺序、WGS84 约定、多边形环规则，以及它在体积、属性和坐标系上的限制。
 heading: GeoJSON 格式详解：结构、坐标顺序与限制
 group: vector

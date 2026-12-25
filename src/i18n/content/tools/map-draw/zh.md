@@ -1,5 +1,5 @@
 ---
-title: '在线地图绘制器 | 地理工具箱'
+title: '在线地图绘制器 | GIS 在线工具'
 description: '在地图上直接绘制点、线、面、矩形与圆，实时量测长度与面积，编辑属性，并导出 GeoJSON、KML、GPX、WKT 或 CSV。支持撤销重做与本地自动保存。'
 updated: 2026-11-23
 readingMinutes: 5

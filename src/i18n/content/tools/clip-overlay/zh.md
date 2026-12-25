@@ -1,5 +1,5 @@
 ---
-title: '图层裁切与叠加 | 地理工具箱'
+title: '图层裁切与叠加 | GIS 在线工具'
 description: '上传两个矢量图层，在浏览器里完成裁切 Clip、相交 Intersect、擦除 Difference，或按米做 Douglas–Peucker 几何简化，结果导出 GeoJSON，文件不上传。'
 updated: 2026-11-23
 readingMinutes: 5

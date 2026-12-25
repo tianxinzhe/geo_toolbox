@@ -1,5 +1,5 @@
 ---
-title: 'Google Tile Coordinates — Export XYZ lists | GeoToolbox'
+title: 'Google Tile Coordinates — Export XYZ lists | GIS Online Tools'
 description: 'Draw a rectangle or import GeoJSON, compute Google/XYZ tile numbers at the zooms you choose, and export x/y/z CSV or tile polygons as GeoJSON.'
 updated: 2026-11-23
 faq:

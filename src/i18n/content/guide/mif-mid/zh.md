@@ -1,5 +1,5 @@
 ---
-title: MIF/MID 格式详解：几何与属性双文件 | 地理工具箱
+title: MIF/MID 格式详解：几何与属性双文件 | GIS 在线工具
 description: MIF 的 Version、Charset、Columns、Data 结构，Point、Line、Region 等几何关键字，MID 属性行的一一对应关系，以及编码和坐标系限制。
 heading: MIF/MID 格式详解：几何与属性双文件
 group: vector

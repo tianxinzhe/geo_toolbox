@@ -1,5 +1,5 @@
 ---
-title: 'Merge Layers — Combine vector files | GeoToolbox'
+title: 'Merge Layers — Combine vector files | GIS Online Tools'
 description: 'Select several GeoJSON, KML, Shapefile or GeoPackage files, choose a layer in multi-layer containers, merge features and export GeoJSON locally.'
 updated: 2026-11-13
 faq:

@@ -1,6 +1,6 @@
 ---
-title: '矢量格式转换：GeoJSON、KML | 地理工具箱'
-description: '在 GeoJSON、KML/KMZ、GPX、Shapefile、GeoPackage、FlatGeobuf、CSV/Excel、WKT、TopoJSON 等十余种矢量格式之间互转，保留属性，文件不上传、全部本地处理。'
+title: 'GeoJSON、KML、GPX 格式转换：在线互转，文件不上传 | GIS 在线工具'
+description: 'GeoJSON、KML/KMZ、GPX、Shapefile、GeoPackage、FlatGeobuf、CSV/Excel、WKT、TopoJSON 十余种矢量格式免费在线互转，属性保留，文件不上传、全部在浏览器本地处理。'
 updated: 2026-11-23
 faq:
   - q: '文件会被上传到服务器吗？'
@@ -13,6 +13,16 @@ faq:
     a: '所有要素都是点时，输出为 lng,lat 两列加原有属性列；只要存在线或面，就改成一列 WKT 几何加属性列。这样任何几何类型都不会在 CSV 里丢失。下载前结果区会显示当前采用的是哪一种形态。'
   - q: 'FlatGeobuf 与 GeoPackage 支持到什么程度？'
     a: '两者都按单图层处理：FGB 读写一个要素集合，GPKG 只读取第一个要素图层，并提示其余图层数量。导出 GPKG 固定为 EPSG:4326、表名 features、几何列 geom；属性列类型跨要素推断，类型冲突时降级为文本，嵌套对象转成 JSON 字符串。FGB 的列结构由首条要素推断，工具会先对齐所有要素的属性列，类型不一致时统一为文本。两种格式都是二进制，页面内不提供预览；空几何写入 NULL，并在结果区提示。'
+  - q: '怎么把 GeoJSON 转成 KML？'
+    a: '源格式选 GeoJSON，目标格式选 KML 或 KMZ，把 .geojson 文件拖进页面，预览确认后下载即可。属性会保留，坐标按 WGS84 处理。'
+  - q: 'Shapefile 怎么转成 GeoJSON？'
+    a: '先把 .shp、.dbf、.shx、.prj 一起打包成 ZIP，源格式选 Shapefile、目标格式选 GeoJSON。ZIP 里带 .prj 时按它声明的坐标系转换到 WGS84，否则按 WGS84 原样处理。'
+  - q: 'CSV 或 Excel 怎么转成 GeoJSON？'
+    a: '上传 CSV、TSV 或 XLSX，工具会自动识别 lat/lng、纬度/经度等常见列名；认不出来时列出表头让你手动指定经纬度列，再选目标格式 GeoJSON。'
+  - q: '这个工具免费吗？有数量限制吗？'
+    a: '免费，不需要注册。单个文件上限 20 MB、最多 5 万个要素；粘贴文本上限 20 万字符。'
+  - q: '支持一次转换多个文件吗？'
+    a: '当前一次处理一个文件。需要合并多个图层时，可以先用「图层合并」工具合并，再回到这里转换。'
 ---
 
 ## 这个工具解决什么问题
@@ -20,6 +30,51 @@ faq:
 同一份地理数据，换个软件就换一种格式要求：桌面 GIS 偏好 GeoJSON 或 TopoJSON，Google Earth 要 KML/KMZ，GPS 设备与运动应用要 GPX，数据分析和报表要 CSV，数据库与开发联调又常用 WKT；数据量大时、或者在 GIS 数据库之间倒腾时，FlatGeobuf 与 GeoPackage 越来越常见。转换本身不难，难的是找一个不用注册、不用上传、还能把属性与几何都留住的工具。
 
 本工具把整条链路放在浏览器里：选源格式与目标格式 → 读取 → 解析 → 摘要与校验 → 预览 → 下载。文件不会离开你的设备。
+
+## 常用转换
+
+下面是最常见的几组转换，点链接直接跳到对应组合。每组操作路径都一样：选源格式 → 选目标格式 → 拖入文件 → 预览 → 下载。
+
+- [GeoJSON 转 KML](#geojson-转-kml) —— 导入 Google Earth、Google Maps
+- [KML 转 GeoJSON](#kml-转-geojson) —— 在网页地图、GIS 与数据库中使用
+- [Shapefile 转 GeoJSON](#shapefile-转-geojson) —— 把 SHP 数据发布到网页地图
+- [GeoJSON 转 Shapefile](#geojson-转-shapefile) —— 交给 QGIS、ArcGIS 或传统 GIS 流程
+- [GPX 转 GeoJSON](#gpx-转-geojson) —— 把轨迹和航点放进地图
+- [GeoJSON 转 GPX](#geojson-转-gpx) —— 导入运动手表、码表与 GPS 设备
+- [CSV 转 GeoJSON](#csv-转-geojson) —— 把表格里的经纬度变成地图图层
+- [DXF 转 GeoJSON](#dxf-转-geojson) —— 把 CAD 线划图带进 GIS
+
+## GeoJSON 转 KML
+
+源格式选 GeoJSON，目标格式选 KML 或 KMZ，把 `.geojson` 文件拖进页面即可。属性会保留在 KML 里，导入 Google Earth 后仍能在要素信息中看到。KMZ 只是压缩后的 KML，体积更小，适合分享。
+
+## KML 转 GeoJSON
+
+支持 `.kml` 与 `.kmz`。KML 里的点、线、多边形会分别转成 GeoJSON 的 Point、LineString 与 Polygon，文件夹结构展平为属性。KML 的图标与样式不会带过来，几何与属性会保留。
+
+## Shapefile 转 GeoJSON
+
+把 `.shp`、`.dbf`、`.shx`、`.prj` 一起打包成 ZIP 再上传，源格式选 Shapefile，目标格式选 GeoJSON。ZIP 里带 `.prj` 时，工具按声明的坐标系转换到 WGS84；没有 `.prj` 就按 WGS84 原样处理，并在摘要里提示。一次只读第一个图层。
+
+## GeoJSON 转 Shapefile
+
+导出的是一个 ZIP，内含 `.shp/.shx/.dbf/.prj/.cpg`，坐标统一为 WGS84，属性以 UTF-8 写入 DBF。一个 Shapefile 图层只能容纳一种几何类型，点线面混在一起会被拆成多个图层；DBF 字段名限 10 个字符，超长会被重命名并提示。
+
+## GPX 转 GeoJSON
+
+GPX 的航点（wpt）转成点，路线（rte）与轨迹（trk）转成线。GPX 规范里没有面，所以输出不会出现 Polygon，转换后可以直接叠加到地图上看。
+
+## GeoJSON 转 GPX
+
+只有点和线能完整落进 GPX。目标格式选 GPX 而数据里有面要素时，工具会先列出受影响的要素数量与类型，让你选择跳过或换格式。GPX 只能承载 name 与 description，其余属性需要合并进描述或丢弃，由你决定。
+
+## CSV 转 GeoJSON
+
+上传 CSV、TSV 或 XLSX，工具会自动识别 `lat/lng`、`latitude/longitude`、`纬度/经度`、`y/x` 这类列名，把每一行转成要素；表里有 WKT 几何列时按几何转成线或面，否则按点处理。认不出列名时不会猜，而是列出表头让你手动指定经纬度列。
+
+## DXF 转 GeoJSON
+
+只处理 ASCII 二维实体：POINT、LINE、LWPOLYLINE、POLYLINE、CIRCLE、ARC。DXF 不携带属性，CAD 坐标也不声明地理坐标系，所以转换后得到的是一组纯几何。要放到地图上，得先确认原始 CAD 图对应的投影与坐标范围。
 
 ## 支持的格式
 
